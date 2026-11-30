@@ -34,8 +34,8 @@
 <i>Always Messing with Tech ● Lives on Coffee and Code ● Always Developing ● Creativity and Possibilities with Technology</i>
 <h2>Languages &amp; Tools</h2>
 <p>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,php,js,ts,go,rust,cs,cpp,java,godot,html,css,vue,svelte,nodejs,bash,powershell,git,docker,nginx,linux,discord">
+  <a href="https://stuxie.dev">
+    <img src="https://skillicons.dev/icons?i=python,php,js,ts,go,rust,cs,cpp,java,godot,html,css,vue,svelte,nodejs,bash,powershell,git,docker,nginx,linux,discord,fluxer">
   </a>
 </p>
 <h2>Featured Projects</h2>
@@ -86,6 +86,14 @@
   <a href="https://status.stuxie.dev">StuxieDev Status</a> ●
   <a href="https://archives.stuxie.dev">StuxieDev Archives</a> ●
   <a href="https://links.stuxie.dev">StuxieDev Links</a>
+</p>
+<p>
+  <b>Fluxer:</b>
+  <a href="https://fluxer.music">Fluxer.Music</a> ●
+  <a href="https://setup.fluxer.now">Setup.Fluxer.Now</a> ●
+  <a href="https://fluxer.life">Fluxer.Life</a> ●
+  <a href="https://fluxer.dad">Fluxer.Dad</a> ●
+  Fluxer.How (coming soon)
 </p>
 <p>
   <b>Tools:</b>
@@ -287,7 +295,7 @@
 <p>
   <b>Find me on Discord</b>
   <br>
-  <img src="https://discord.c99.nl/widget/theme-2/454714967954817024.png">
+  <img src="https://statusbanner.com/banner/cyber-neon/454714967954817024.svg?hideTag=1&hideBadges=1&animatedAvatar=1&radius=16">
 </p>
 <h2>Business</h2>
 <p>
