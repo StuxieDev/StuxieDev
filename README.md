@@ -88,6 +88,14 @@
   <a href="https://links.stuxie.dev">StuxieDev Links</a>
 </p>
 <p>
+  <b>Fluxer:</b>
+  <a href="https://fluxer.music">Fluxer.Music</a> ●
+  <a href="https://setup.fluxer.now">Setup.Fluxer.Now</a> ●
+  <a href="https://fluxer.life">Fluxer.Life</a> ●
+  <a href="https://fluxer.dad">Fluxer.Dad</a> ●
+  Fluxer.How (coming soon)
+</p>
+<p>
   <b>Tools:</b>
   <a href="https://github.com/StuxieDev/Fix-Blank-Steam-Icons">Fix Blank Steam Icons</a> ●
   <a href="https://github.com/StuxieDev/git-scripts">git-scripts</a> ●
