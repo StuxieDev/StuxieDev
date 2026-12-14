@@ -145,26 +145,14 @@
   <tr>
     <td align="center" width="50%">
       <div align="center">
-        <a href="https://github.com/StuxCloud">
-          <picture><source media="(prefers-color-scheme: dark)" srcset="https://global.media.stux.cloud/icon-light.png"><source media="(prefers-color-scheme: light)" srcset="https://global.media.stux.cloud/icon-dark.png"><img src="https://global.media.stux.cloud/icon-dark.png" width="80"></picture><br>
-          <b>Stux.Cloud</b>
+        <a href="https://github.com/StuxGames">
+          <picture><source media="(prefers-color-scheme: dark)" srcset="https://global.media.stux.games/icon-light.png"><source media="(prefers-color-scheme: light)" srcset="https://global.media.stux.games/icon-dark.png"><img src="https://global.media.stux.games/icon-dark.png" width="80"></picture><br>
+          <b>Stux.Games</b>
         </a><br>
-        <sub>Powering everything, quietly &amp; securely!</sub><br><br>
-        <img width="480" src="https://raw.githubusercontent.com/StuxCloud/.github/metrics/stats.svg">
+        <sub>Made to be played.</sub><br><br>
+        <img width="480" src="https://raw.githubusercontent.com/StuxGames/.github/metrics/stats.svg">
       </div>
     </td>
-    <td align="center" width="50%">
-      <div align="center">
-        <a href="https://github.com/StuxAPIs">
-          <picture><source media="(prefers-color-scheme: dark)" srcset="https://global.media.stuxapis.net/icon-light.png"><source media="(prefers-color-scheme: light)" srcset="https://global.media.stuxapis.net/icon-dark.png"><img src="https://global.media.stuxapis.net/icon-dark.png" width="80"></picture><br>
-          <b>StuxAPIs</b>
-        </a><br>
-        <sub>Powering the Stux.Group Ecosystem</sub><br><br>
-        <img width="480" src="https://raw.githubusercontent.com/StuxAPIs/.github/metrics/stats.svg">
-      </div>
-    </td>
-  </tr>
-  <tr>
     <td align="center" width="50%">
       <div align="center">
         <a href="https://github.com/StuxMusic">
@@ -175,18 +163,18 @@
         <img width="480" src="https://raw.githubusercontent.com/StuxMusic/.github/metrics/stats.svg">
       </div>
     </td>
-    <td align="center" width="50%">
-      <div align="center">
-        <a href="https://github.com/StuxDigital">
-          <picture><source media="(prefers-color-scheme: dark)" srcset="https://global.media.stux.digital/icon-light.png"><source media="(prefers-color-scheme: light)" srcset="https://global.media.stux.digital/icon-dark.png"><img src="https://global.media.stux.digital/icon-dark.png" width="80"></picture><br>
-          <b>Stux.Digital</b>
-        </a><br>
-        <sub>From idea to online.</sub><br><br>
-        <img width="480" src="https://raw.githubusercontent.com/StuxDigital/.github/metrics/stats.svg">
-      </div>
-    </td>
   </tr>
   <tr>
+    <td align="center" width="50%">
+      <div align="center">
+        <a href="https://github.com/StuxAPIs">
+          <picture><source media="(prefers-color-scheme: dark)" srcset="https://global.media.stuxapis.net/icon-light.png"><source media="(prefers-color-scheme: light)" srcset="https://global.media.stuxapis.net/icon-dark.png"><img src="https://global.media.stuxapis.net/icon-dark.png" width="80"></picture><br>
+          <b>StuxAPIs</b>
+        </a><br>
+        <sub>Powering the Stux.Group Ecosystem</sub><br><br>
+        <img width="480" src="https://raw.githubusercontent.com/StuxAPIs/.github/metrics/stats.svg">
+      </div>
+    </td>
     <td align="center" width="50%">
       <div align="center">
         <a href="https://github.com/StuxDesign">
@@ -197,14 +185,26 @@
         <img width="480" src="https://raw.githubusercontent.com/StuxDesign/.github/metrics/stats.svg">
       </div>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="50%">
       <div align="center">
-        <a href="https://github.com/StuxGames">
-          <picture><source media="(prefers-color-scheme: dark)" srcset="https://global.media.stux.games/icon-light.png"><source media="(prefers-color-scheme: light)" srcset="https://global.media.stux.games/icon-dark.png"><img src="https://global.media.stux.games/icon-dark.png" width="80"></picture><br>
-          <b>Stux.Games</b>
+        <a href="https://github.com/StuxDigital">
+          <picture><source media="(prefers-color-scheme: dark)" srcset="https://global.media.stux.digital/icon-light.png"><source media="(prefers-color-scheme: light)" srcset="https://global.media.stux.digital/icon-dark.png"><img src="https://global.media.stux.digital/icon-dark.png" width="80"></picture><br>
+          <b>Stux.Digital</b>
         </a><br>
-        <sub>Made to be played.</sub><br><br>
-        <img width="480" src="https://raw.githubusercontent.com/StuxGames/.github/metrics/stats.svg">
+        <sub>From idea to online.</sub><br><br>
+        <img width="480" src="https://raw.githubusercontent.com/StuxDigital/.github/metrics/stats.svg">
+      </div>
+    </td>
+    <td align="center" width="50%">
+      <div align="center">
+        <a href="https://github.com/StuxCloud">
+          <picture><source media="(prefers-color-scheme: dark)" srcset="https://global.media.stux.cloud/icon-light.png"><source media="(prefers-color-scheme: light)" srcset="https://global.media.stux.cloud/icon-dark.png"><img src="https://global.media.stux.cloud/icon-dark.png" width="80"></picture><br>
+          <b>Stux.Cloud</b>
+        </a><br>
+        <sub>Powering everything, quietly &amp; securely!</sub><br><br>
+        <img width="480" src="https://raw.githubusercontent.com/StuxCloud/.github/metrics/stats.svg">
       </div>
     </td>
   </tr>
