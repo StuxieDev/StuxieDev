@@ -4,6 +4,13 @@ All notable changes to this profile repo are documented here. The format is
 based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this
 project adheres to [Date Versioning](https://datevers.ing) since v26.10.23 (`YY.MM.DD`, the UTC release date, with `-1`, `-2`… for later releases the same day); earlier releases used [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## v26.12.14
+
+### Changed
+
+- **The Stux.Group brands are in Stux.Group's new order**, as on stux.group and services.stux.group: Stuxedo,
+  Stux.Dev, Stux.Games, Stux.Music, StuxAPIs, Stux.Design, Stux.Digital, Stux.Cloud.
+
 ## v26.11.29
 
 ### Added
